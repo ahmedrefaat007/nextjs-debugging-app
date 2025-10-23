@@ -1,0 +1,52 @@
+{
+  "recommendations": [
+    // TypeScript & JavaScript Development
+    "ms-vscode.vscode-typescript-next",
+    "bradlc.vscode-tailwindcss",
+    
+    // React & Next.js Development
+    "dsznajder.es7-react-js-snippets",
+    "formulahendry.auto-rename-tag",
+    "burkeholland.simple-react-snippets",
+    
+    // Code Quality & Formatting
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-vscode.vscode-json",
+    
+    // Git Integration
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    "github.vscode-github-actions",
+    
+    // Debugging & Development Tools
+    "ms-vscode.js-debug",
+    "firefox-devtools.vscode-firefox-debug",
+    "msjsdiag.vscode-react-native",
+    
+    // File Management & Navigation
+    "christian-kohler.path-intellisense",
+    "christian-kohler.npm-intellisense",
+    "zignd.html-css-class-completion",
+    
+    // Docker Support (for docker-compose.yml)
+    "ms-vscode-remote.remote-containers",
+    "ms-azuretools.vscode-docker",
+    
+    // Bundle Analysis & Performance
+    "wix.vscode-import-cost",
+    "streetsidesoftware.code-spell-checker",
+    
+    // Sentry Integration
+    "sentry.sentry-vscode",
+    
+    // Additional Utilities
+    "ms-vscode.vscode-json5",
+    "redhat.vscode-yaml",
+    "ms-vscode.hexeditor"
+  ],
+  "unwantedRecommendations": [
+    "ms-vscode.vscode-typescript",
+    "hookyqr.beautify"
+  ]
+}
