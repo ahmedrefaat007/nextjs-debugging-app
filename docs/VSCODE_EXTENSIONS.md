@@ -112,14 +112,47 @@ Alternatively, you can:
   - View errors and performance data in VS Code
   - Quick navigation to error sources
 
+## Workspace Settings
+
+The project includes a comprehensive `.vscode/settings.json` file that automatically configures VS Code for optimal development experience. These settings are applied automatically when you open the workspace and work alongside the recommended extensions.
+
+### Key Configuration Areas
+
+**✅ Auto-Save & Format-on-Save**
+- Auto-save enabled on focus change
+- Format on save, paste, and type enabled
+- ESLint auto-fix on save
+- Automatic import organization and sorting
+
+**✅ Formatting Standards**
+- 2-space indentation for consistency
+- Single quotes preferred
+- Trailing commas for ES5 compatibility
+- 80-character line width with 120-character ruler
+- LF line endings for cross-platform compatibility
+
+**✅ TypeScript Optimization**
+- Enhanced IntelliSense and auto-imports
+- Inlay hints for better code understanding
+- Automatic import updates when moving files
+- Function completion suggestions
+
+**✅ File Associations**
+- Proper language detection for config files
+- Docker and environment file recognition
+- TypeScript React (.tsx) file handling
+
 ## Configuration Notes
 
 ### Prettier Setup
-The project uses Prettier for code formatting. To enable format on save:
-1. Open VS Code settings (`Ctrl+,` or `Cmd+,`)
-2. Search for "format on save"
-3. Enable "Editor: Format On Save"
-4. Set "Editor: Default Formatter" to "Prettier - Code formatter"
+The workspace settings automatically configure Prettier with the following defaults:
+- Single quotes for strings
+- 2-space tab width
+- Semicolons enabled
+- Trailing commas (ES5)
+- Arrow function parentheses avoided when possible
+
+**No manual setup required** - the workspace settings handle everything automatically!
 
 ### ESLint Configuration
 ESLint is configured with `eslint-config-next` for Next.js best practices. The extension will automatically detect the configuration and provide real-time feedback.
