@@ -1,0 +1,42 @@
+{
+  "TypeScript: interface": {
+    "prefix": "ts-interface",
+    "body": [
+      "export interface ${1:Name} {",
+      "  ${2:property}: ${3:string};",
+      "  $0",
+      "}"
+    ],
+    "description": "Create a TypeScript interface."
+  },
+  "TypeScript: type alias": {
+    "prefix": "ts-type",
+    "body": [
+      "export type ${1:Name} = {",
+      "  ${2:property}: ${3:string};",
+      "  $0",
+      "};"
+    ],
+    "description": "Create a TypeScript type alias."
+  },
+  "TypeScript: enum": {
+    "prefix": "ts-enum",
+    "body": [
+      "export enum ${1:Name} {",
+      "  ${2:Key} = '${3:value}',",
+      "  $0",
+      "}"
+    ],
+    "description": "Create a TypeScript enum."
+  },
+  "TypeScript: Props interface (readonly/optional)": {
+    "prefix": "ts-props",
+    "body": [
+      "export interface ${1:Props} {",
+      "  readonly ${2:prop}?: ${3:string};",
+      "  $0",
+      "}"
+    ],
+    "description": "Props interface template with readonly and optional examples."
+  }
+}

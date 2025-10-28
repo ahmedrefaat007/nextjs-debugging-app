@@ -1,0 +1,57 @@
+{
+  "TypeScript React: Functional Component (named)": {
+    "prefix": "rfc-tsx",
+    "body": [
+      "import React from 'react';",
+      "",
+      "interface ${2:${1}Props} {",
+      "  $3",
+      "}",
+      "",
+      "const ${1}: React.FC<${2:${1}Props}> = ({ $4 }) => {",
+      "  return (",
+      "    <div>",
+      "      $0",
+      "    </div>",
+      "  );",
+      "};",
+      "",
+      "export default ${1};"
+    ],
+    "description": "TypeScript React functional component with props interface scaffold."
+  },
+  "JavaScript React: Functional Component (named)": {
+    "prefix": "rfc-jsx",
+    "body": [
+      "import React from 'react';",
+      "",
+      "const ${1} = ({ $2 }) => {",
+      "  return (",
+      "    <div>",
+      "      $0",
+      "    </div>",
+      "  );",
+      "};",
+      "",
+      "export default ${1};"
+    ],
+    "description": "JavaScript React functional component scaffold."
+  },
+  "TypeScript React: memo component": {
+    "prefix": "rmemo",
+    "body": [
+      "import React from 'react';",
+      "",
+      "interface ${2:${1}Props} {",
+      "  $3",
+      "}",
+      "",
+      "const ${1}: React.FC<${2:${1}Props}> = ({ $4 }) => {",
+      "  return <div>$0</div>;",
+      "};",
+      "",
+      "export default React.memo(${1});"
+    ],
+    "description": "TypeScript React component wrapped with React.memo."
+  }
+}

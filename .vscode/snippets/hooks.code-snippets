@@ -1,0 +1,87 @@
+{
+  "React: useState (typed)": {
+    "prefix": "use-state",
+    "body": [
+      "const [${1:state}, set${1/(.*)/${1:/capitalize}/}] = React.useState<${2:string}>(${3:initial});",
+      "$0"
+    ],
+    "description": "useState with explicit generic typing and setter name auto-capitalization."
+  },
+  "React: useEffect (cleanup)": {
+    "prefix": "use-effect",
+    "body": [
+      "React.useEffect(() => {",
+      "  ${1:// effect}",
+      "",
+      "  return () => {",
+      "    ${2:// cleanup}",
+      "  };",
+      "}, [${3:dependencies}]);",
+      "$0"
+    ],
+    "description": "useEffect with cleanup function and dependency placeholder."
+  },
+  "React: useRef (typed)": {
+    "prefix": "use-ref",
+    "body": [
+      "const ${1:ref} = React.useRef<${2:HTMLElement | null}>(${3:null});",
+      "$0"
+    ],
+    "description": "useRef with explicit typing (e.g., HTMLElement | null)."
+  },
+  "React: useCallback": {
+    "prefix": "use-callback",
+    "body": [
+      "const ${1:fn} = React.useCallback(($2) => {",
+      "  $3",
+      "}, [${4:deps}]);",
+      "$0"
+    ],
+    "description": "useCallback scaffold with dependencies placeholder."
+  },
+  "React: useMemo": {
+    "prefix": "use-memo",
+    "body": [
+      "const ${1:value} = React.useMemo(() => {",
+      "  return ${2:computedValue};",
+      "}, [${3:deps}]);",
+      "$0"
+    ],
+    "description": "useMemo scaffold with dependencies."
+  },
+  "Custom Hook: useFetch (basic)": {
+    "prefix": "use-fetch",
+    "body": [
+      "import React from 'react';",
+      "",
+      "export const useFetch = <T,>(url: string) => {",
+      "  const [data, setData] = React.useState<T | null>(null);",
+      "  const [loading, setLoading] = React.useState(true);",
+      "  const [error, setError] = React.useState<Error | null>(null);",
+      "",
+      "  React.useEffect(() => {",
+      "    let cancelled = false;",
+      "    (async () => {",
+      "      try {",
+      "        const res = await fetch(url);",
+      "        const json = (await res.json()) as T;",
+      "        if (!cancelled) setData(json);",
+      "      } catch (err) {",
+      "        if (!cancelled) setError(err as Error);",
+      "      } finally {",
+      "        if (!cancelled) setLoading(false);",
+      "      }",
+      "    })();",
+      "",
+      "    return () => {",
+      "      cancelled = true;",
+      "    };",
+      "  }, [url]);",
+      "",
+      "  return { data, loading, error };",
+      "};",
+      "$0"
+    ],
+    "description": "Basic typed useFetch hook scaffold returning data/loading/error."
+  }
+}
